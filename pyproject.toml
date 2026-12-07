@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "draw-request-check"
+version = "0.1.0"
+description = "Offline arithmetic and column-rule check for HUD-style construction draw request CSVs: caps, totals, holdback, net due."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["construction-loan", "draw-request", "hud", "fha", "mortgage", "csv", "data-validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Topic :: Office/Business :: Financial",
+]
+dependencies = []
+
+[project.scripts]
+draw-request-check = "draw_request_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/draw-request-check"
+Repository = "https://github.com/bde-labs/draw-request-check"
+Issues = "https://github.com/bde-labs/draw-request-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["draw_request_check*"]
